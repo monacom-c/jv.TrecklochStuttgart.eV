@@ -29,18 +29,18 @@ German
 - Club66
 
 <table>
-＜tr>
+<tr>
 <td>
-<img src="./0.images/IMG_7680.jpeg" alt="image"/>
+<img src="./0.img/IMG_7680.png" alt="image"/>
 </td><td>
-<img src="./0.images/IMG_7681.jpeg" alt="image"/>
+<img src="./0.img/IMG_7681.png" alt="image"/>
 </td><td>
-<img src="./0.images/IMG_7682.jpeg" alt="image"/>
+<img src="./0.img/IMG_7682.png" alt="image"/>
 </td><td>
-<img src="./0.images/IMG_7683.jpeg" alt="image"/>
+<img src="./0.img/IMG_7683.png" alt="image"/>
 </td><td>
-<img src="./0.images/IMG_7684.jpeg" alt="image"/>
-</td>＜/tr>
+<img src="./0.img/IMG_7684.png" alt="image"/>
+</td></tr>
 </table>
 
 tbc.
